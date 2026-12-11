@@ -1,4 +1,7 @@
 # wickedhot
+
+[![PyPI](https://img.shields.io/pypi/v/wickedhot)](https://pypi.org/project/wickedhot/)
+
 Wicked easy one-hot-encoder in pure python with no dependencies
 
 Properties
